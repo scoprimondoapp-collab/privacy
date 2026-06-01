@@ -2,8 +2,7 @@ Scegli la lingua / Choose your language:
 * [English](#english)
 * [Italiano](#italiano)
 * [Español](#español)
-* [Deutsch](#deutsch)
-* [Français](#français)
+
 
 
 
